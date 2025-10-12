@@ -1,0 +1,54 @@
+{
+  "timestamp": "2025-09-30T14:25:42.278Z",
+  "incompleteFolders": [
+    {
+      "name": "3",
+      "vpsCount": 26129,
+      "supabaseCount": 26122,
+      "missing": 7
+    },
+    {
+      "name": "15",
+      "vpsCount": 10547,
+      "supabaseCount": 10543,
+      "missing": 4
+    },
+    {
+      "name": "85",
+      "vpsCount": 12285,
+      "supabaseCount": 12282,
+      "missing": 3
+    },
+    {
+      "name": "95",
+      "vpsCount": 68818,
+      "supabaseCount": 68817,
+      "missing": 1
+    },
+    {
+      "name": "140",
+      "vpsCount": 21826,
+      "supabaseCount": 21824,
+      "missing": 2
+    },
+    {
+      "name": "175",
+      "vpsCount": 7916,
+      "supabaseCount": 7915,
+      "missing": 1
+    },
+    {
+      "name": "218",
+      "vpsCount": 6455,
+      "supabaseCount": 6454,
+      "missing": 1
+    },
+    {
+      "name": "4819",
+      "vpsCount": 22850,
+      "supabaseCount": 22811,
+      "missing": 39
+    }
+  ],
+  "totalMissing": 58
+}

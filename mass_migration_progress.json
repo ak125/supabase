@@ -1,0 +1,93 @@
+{
+  "completed": [
+    {
+      "folder": "154",
+      "limit": 5000,
+      "duration": 27.045,
+      "timestamp": "2025-09-29T21:39:25.838Z"
+    },
+    {
+      "folder": "159",
+      "limit": 5000,
+      "duration": 27.776,
+      "timestamp": "2025-09-29T21:39:55.618Z"
+    },
+    {
+      "folder": "4434",
+      "limit": 5000,
+      "duration": 38.543,
+      "timestamp": "2025-09-29T21:40:36.164Z"
+    },
+    {
+      "folder": "175",
+      "limit": 8000,
+      "duration": 37.19,
+      "timestamp": "2025-09-29T21:41:15.357Z"
+    },
+    {
+      "folder": "110",
+      "limit": 8000,
+      "duration": 34.11,
+      "timestamp": "2025-09-29T21:41:51.471Z"
+    },
+    {
+      "folder": "39",
+      "limit": 20000,
+      "duration": 61.697,
+      "timestamp": "2025-09-29T21:42:55.172Z"
+    },
+    {
+      "folder": "408",
+      "limit": 20000,
+      "duration": 63.104,
+      "timestamp": "2025-09-29T21:44:00.280Z"
+    },
+    {
+      "folder": "16",
+      "limit": 20000,
+      "duration": 580.719,
+      "timestamp": "2025-09-29T21:53:43.002Z"
+    },
+    {
+      "folder": "30",
+      "limit": 50000,
+      "duration": 191.41,
+      "timestamp": "2025-09-29T21:56:56.417Z"
+    },
+    {
+      "folder": "298",
+      "limit": 50000,
+      "duration": 159.332,
+      "timestamp": "2025-09-29T21:59:37.752Z"
+    },
+    {
+      "folder": "161",
+      "limit": 100000,
+      "duration": 908.219,
+      "timestamp": "2025-09-29T22:14:47.974Z"
+    },
+    {
+      "folder": "13",
+      "limit": 200000,
+      "duration": 956.245,
+      "timestamp": "2025-09-29T22:30:46.233Z"
+    },
+    {
+      "folder": "123",
+      "limit": 100000,
+      "duration": 626.05,
+      "timestamp": "2025-09-29T22:41:14.286Z"
+    },
+    {
+      "folder": "101",
+      "limit": 75000,
+      "duration": 457.251,
+      "timestamp": "2025-09-29T22:48:53.548Z"
+    }
+  ],
+  "failed": [],
+  "inProgress": null,
+  "totalMigrated": 0,
+  "startTime": "2025-09-29T21:38:58.791Z",
+  "estimatedCompletion": null
+}

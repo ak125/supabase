@@ -1,0 +1,20 @@
+# ⚠️ FICHIERS SENSIBLES - NE PAS COMMITTER
+
+# Configuration avec credentials
+automecanik-site/original/config/sql.conf.php
+automecanik-site/original/config/sql.conf.80.php
+automecanik-site/original/config/sql.conf.443.php
+automecanik-site/original/config/mailin.sendinblue.php
+
+# Fichiers avec clés API
+automecanik-site/original/myspace.pswd.php
+
+# Certificats SSL
+automecanik-site/original/SQL/SSLNEW2025/
+
+# Core backend (peut contenir des credentials)
+automecanik-site/original/core/config/sql.conf.php
+automecanik-site/original/core/config/sql.conf.port443.php
+
+# Massdoc backend
+automecanik-site/original/massdoc/config/

@@ -26,11 +26,13 @@ echo "   Source : $VPS_USER@$VPS_IP:$SITE_PATH"
 echo "   Destination : $LOCAL_PATH"
 echo ""
 
-# Estimer la taille
-echo "⏳ Estimation de la taille à télécharger..."
-SIZE=$(ssh -i "$SSH_KEY" "$VPS_USER@$VPS_IP" \
-    "du -sh $SITE_PATH --exclude=rack 2>/dev/null | cut -f1")
-echo "📊 Taille estimée: $SIZE"
+echo "⚠️  IMPORTANT: Ce script télécharge uniquement le code (pas d'analyse sur le VPS)"
+echo "   L'analyse sera faite localement après le téléchargement"
+echo ""
+
+# Estimation simplifiée sans commande lourde
+echo "⏳ Préparation du téléchargement..."
+echo "📊 Exclusions: images (rack/), fichiers média volumineux"
 echo ""
 
 read -p "Continuer avec le téléchargement ? (y/n) " -n 1 -r

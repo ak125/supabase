@@ -1,0 +1,161 @@
+=== ./blog.advice.gamme.item.php ===
+=== ./blog.advice.gamme.php ===
+199:					<h1><?php echo $pageh1; ?></h1>
+284:					<h2><?php echo $result_h2['BA2_H2']; ?></h2>
+332:						<h3 class="blog" id="<?php echo $this_ba3_marker; ?>"><?php echo $result_h3['BA3_H3']; ?></h3>
+395:					<h2>on vous propose</h2>
+498:					<h2>Les <?php echo $pg_name_site; ?> des véhicules les plus vendus</h2>
+=== ./blog.advice.php ===
+81:				<h2><?php echo $this_mf_name; ?></h2>
+=== ./blog.constructeurs.marque.php ===
+189:					<h1><?php echo $pageh1; ?></h1>
+283:			<h2>LES MODELES LES PLUS CONSULTÉES <?php echo $marque_name_site; ?></h2>
+=== ./blog.constructeurs.php ===
+68:				<h2>Marques des constructeurs automobile</h2>
+114:				<h2>LES PIÈCES AUTOS D'ORIGINE OEM</h2>
+154:			<h2>LES MODELES LES PLUS CONSULTÉES</h2>
+=== ./blog.guide.item.php ===
+156:					<h1><?php echo $pageh1; ?></h1>
+240:					<h2><?php echo $result_h2['BG2_H2']; ?></h2>
+286:						<h3 class="blog" id="<?php echo $this_bg3_marker; ?>"><?php echo $result_h3['BG3_H3']; ?></h3>
+339:					<h2>on vous propose</h2>
+=== ./blog.guide.php ===
+=== ./blog.index.php ===
+85:			<h2>articles récents</h2>
+215:			<h2>articles les plus lus</h2>
+=== ./blog.word.php ===
+78:					<h1>ACHAT DE PIÈCES DE VOITURE EN LIGNE</h1>
+89:<h2>Pièces detachées automobiles</h2>
+98:<h2>Le marché de la pièce automobile</h2>
+147:<h2>Les pièces détachées automobiles, pièces de rechange, pièces origine, après-vente autant d'appellationsles pièces autos d'origine OEM</h2>
+166:<h2>Les pièces détachées automobiles OES</h2>
+205:<h2>Les pièces détachées automobiles du marché de l'après-vente</h2>
+238:<h2>GAMME D'ÉCHANGE STANDARD</h2>
+255:<h2>Comment bien choisir les pièces auto ?</h2>
+268:<h2>Tableau</h2>
+=== ./config_analytics.track.php ===
+=== ./config_ariane.conf.php ===
+=== ./config_meta.conf.php ===
+=== ./config_sql.conf.php ===
+=== ./extract_seo_via_php.php ===
+=== ./logique_metier_produits/config_v7.model.pg.php ===
+=== ./logique_metier_produits/products.car.gamme.fiche.call.php ===
+5:<i><h5 class="modal-title" id="pieceTechnicalModalLabel">&nbsp;</h5></i>
+=== ./logique_metier_produits/products.car.gamme.fiche.php ===
+71:    <h1><?php  echo $pageh1; ?></h1>
+108:                        <h2>Critères techniques</h2>
+156:                        <h2>Composition</h2>
+192:                            <h2>References OEM</h2>
+247:                            <h2>References Equipementiers</h2>
+306:                    <h2>Peut être montée sur</h2>
+=== ./logique_metier_produits/v7.products.car.gamme.php ===
+844:				<h1><?php echo $pageh1; ?></h1>
+1210:				        	<h2><?php echo $result_bloc_listing['PIECE_FIL_NAME']." ".$result_bloc_listing['PSF_SIDE']; ?></h2>
+1417:				<h2>informations sur les <?php echo $pg_name_site; ?> de la <?php echo $marque_name_site; ?> <?php echo $modele_name_site; ?> <?php echo $type_name_site; ?></h2>
+1454:				<h2>Pièces à contrôler lors du remplacement des <?php echo $pg_name_site; ?></h2>
+1702:				<h2><?php echo $this_ba_h1; ?></h2>
+=== ./logique_metier_produits/v7.products.fiche.call.php ===
+=== ./logique_metier_produits/v7.products.fiche.php ===
+140:						<h1><?php echo $pageh1; ?></h1>
+233:	                    <h2>Composition</h2>
+275:				        <h2>Ref. OEM</h2>
+326:				        <h2>Ref. Equipementiers</h2>
+379:					        <h2>Peut être montée sur</h2>
+=== ./logique_recherche/search.mine.php ===
+=== ./logique_recherche/v7.search.mine.php ===
+=== ./logique_recherche/v7.search.php ===
+97:				<h1><?php echo $pageh1; ?></h1>
+322:				        	<h2><?php echo $result_bloc_listing['PG_NAME']; ?></h2>
+=== ./logique_recherche/v8.search.php ===
+100:				<h1><?php echo $pageh1; ?></h1>
+319:				        	<h2><?php echo $filter_pg_name; ?></h2>
+=== ./seo__menu.section.php ===
+=== ./seo_index.php ===
+105:			<br><h1><?php echo $pageH1; ?></h1>
+106:            <h2><?php echo $pageH2; ?></h2>
+=== ./seo_pages/homepage_index.php ===
+55:				<h1><?php echo $pageh1; ?></h1>
+153:				<h2>Marques automobile</h2>
+233:				<h2>Catalogue <?php echo $pageh1; ?></h2>
+304:				<h2>Les pièces les plus vendues</h2>
+371:				<h2>Automecanik, votre magasin en ligne des pièces détachées</h2>
+407:				<h2>Marque d'équipementiers d'origine et première monte des contructeurs automobiles</h2>
+=== ./seo_pages/mycart.show.php ===
+60:			<h1><?php echo $pageh1; ?></h1>
+230:				<h2 class="TXTRED">Pour un traitement rapide et la vérification de la compatibilité des pièces avec votre véhicule, veuillez remplir les champs suivants :</h2>
+=== ./seo_pages/myspace.subscribe.php ===
+234:			<h1><?php echo $pageh1; ?></h1>
+291:				<h2 class="TXT">Données de connexion</h2>
+313:				<h2 class="TXT">Données personnelles</h2>
+=== ./seo_pages/products.car.gamme.php ===
+912:			<h1><?php echo $pageh1; ?></h1>
+1317:			<h2>informations sur les <?php echo $pg_name_site; ?> de la <?php echo $marque_name_site; ?> <?php echo $modele_name_site; ?> <?php echo $type_name_site; ?></h2>
+1330:			<h2>Pièces à contrôler lors du remplacement des <?php echo $pg_name_site; ?></h2>
+1560:			<h2><?php echo $this_ba_h1; ?></h2>
+=== ./seo_pages/support.contact.php ===
+60:			<h1><?php echo $pageh1; ?></h1>
+=== ./seo_pages/support.faq.php ===
+60:			<h1><?php echo $pageh1; ?></h1>
+=== ./seo_pages/v7.constructeurs.marque24102021.php ===
+160:				<h1><?php echo $pageh1; ?></h1>
+275:				<h2>Les voitures les plus consultées de la marque <?php echo $marque_name_site; ?></h2>
+441:				<h2>CATALOGUE PIÈCES AUTO <?php echo $marque_name_site; ?> LES PLUS VENDUS</h2>
+716:				<h2><?php echo $this_bsm_h1; ?></h2>
+=== ./seo_pages/v7.constructeurs.type.php ===
+330:				<h1><?php echo $pageh1; ?></h1>
+440:				<h2>Catalogue <?php echo $pageh1; ?></h2>
+517:				<h2>CATALOGUE PIÈCES AUTO <?php echo $marque_name_site; ?> LES PLUS vendus</h2>
+=== ./seo_pages/v7.products.car.gamme19-10-2021.php ===
+841:				<h1><?php echo $pageh1; ?></h1>
+1207:				        	<h2><?php echo $result_bloc_listing['PIECE_FIL_NAME']." ".$result_bloc_listing['PSF_SIDE']; ?></h2>
+1415:				<h2>informations sur les <?php echo $pg_name_site; ?> de la <?php echo $marque_name_site; ?> <?php echo $modele_name_site; ?> <?php echo $type_name_site; ?></h2>
+1452:				<h2>Pièces à contrôler lors du remplacement des <?php echo $pg_name_site; ?></h2>
+1700:				<h2><?php echo $this_ba_h1; ?></h2>
+=== ./seo_pages/v7.products.gamme.php ===
+166:				<h1><?php echo $pageh1; ?></h1>
+299:				<h2><?php echo $this_ba_h1; ?></h2>
+329:					<h2>Conseils sur les <?php echo $pg_name_site; ?></h2>
+375:				<h2>Catalogue <?php echo $mf_name_site; ?></h2>
+485:				<h2>Les motorisations les plus consultées</h2>
+730:				<h2>&Eacute;quipementiers  <?php echo $pg_name_site; ?></h2>
+798:				<h2>Informations sur les <?php echo $pg_name_site; ?></h2>
+=== ./seo_pages/v7.support.avis.php ===
+50:				<h1><?php echo $pageh1; ?></h1>
+=== ./seo_pages/v7.support.cgv.php ===
+50:				<h1><?php echo $pageh1; ?></h1>
+=== ./seo_pages/v7.support.contact.php ===
+50:				<h1><?php echo $pageh1; ?></h1>
+=== ./seo_pages/v7.support.faq.php ===
+50:				<h1><?php echo $pageh1; ?></h1>
+=== ./seo_pages/v7.support.gcrg.php ===
+50:				<h1><?php echo $pageh1; ?></h1>
+=== ./seo_pages/v7.support.mine.php ===
+50:				<h1><?php echo $pageh1; ?></h1>
+=== ./seo_pages/v7.support.ps.php ===
+50:				<h1><?php echo $pageh1; ?></h1>
+=== ./seo_sitemap.constructeurs.php ===
+=== ./seo_sitemap.index.php ===
+106:			<br><h1><?php echo $pageH1; ?></h1>
+107:            <h2><?php echo $pageH2; ?></h2>
+=== ./seo_z.index.php ===
+106:			<br><h1><?php echo $pageH1; ?></h1>
+107:            <h2><?php echo $pageH2; ?></h2>
+211:        <h5 class="modal-title" id="itemUpdateModalLabel">&nbsp;</h5>
+=== ./v7.blog.advice.php ===
+54:				<h1><?php echo $pageh1; ?></h1>
+90:						<h2><?php echo $this_mf_name; ?></h2>
+155:									<h3><?php echo $this_ba_h1; ?></h3>
+=== ./v7.blog.guide.php ===
+54:				<h1><?php echo $pageh1; ?></h1>
+77:						<h2>articles récents</h2>
+115:									<h3><?php echo $this_bg_h1; ?></h3>
+151:						<h2>articles les plus lus</h2>
+=== ./v7.blog.header.section.php ===
+=== ./v7.blog.index.php ===
+52:				<h1><?php echo $pageh1; ?></h1>
+88:						<h2>articles récents</h2>
+128:									<h3><?php echo $this_bg_h1; ?></h3>
+187:									<h3><?php echo $this_ba_h1; ?></h3>
+=== ./v7.blog.side.section.php ===
+6:			<h2>catégories</h2>
+40:		<h2>articles les plus lus</h2>

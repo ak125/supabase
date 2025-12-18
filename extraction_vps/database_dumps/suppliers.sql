@@ -1,0 +1,87 @@
+-- MySQL dump 10.13  Distrib 5.7.42, for Linux (x86_64)
+--
+-- Host: localhost    Database: MASSDOC
+-- ------------------------------------------------------
+-- Server version	5.7.42-0ubuntu0.18.04.1-log
+
+/*!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */;
+/*!40101 SET @OLD_CHARACTER_SET_RESULTS=@@CHARACTER_SET_RESULTS */;
+/*!40101 SET @OLD_COLLATION_CONNECTION=@@COLLATION_CONNECTION */;
+/*!40101 SET NAMES utf8 */;
+/*!40103 SET @OLD_TIME_ZONE=@@TIME_ZONE */;
+/*!40103 SET TIME_ZONE='+00:00' */;
+/*!40014 SET @OLD_UNIQUE_CHECKS=@@UNIQUE_CHECKS, UNIQUE_CHECKS=0 */;
+/*!40014 SET @OLD_FOREIGN_KEY_CHECKS=@@FOREIGN_KEY_CHECKS, FOREIGN_KEY_CHECKS=0 */;
+/*!40101 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='NO_AUTO_VALUE_ON_ZERO' */;
+/*!40111 SET @OLD_SQL_NOTES=@@SQL_NOTES, SQL_NOTES=0 */;
+
+--
+-- Table structure for table `___XTR_SUPPLIER`
+--
+
+DROP TABLE IF EXISTS `___XTR_SUPPLIER`;
+/*!40101 SET @saved_cs_client     = @@character_set_client */;
+/*!40101 SET character_set_client = utf8 */;
+CREATE TABLE `___XTR_SUPPLIER` (
+  `SPL_ID` smallint(5) unsigned NOT NULL AUTO_INCREMENT,
+  `SPL_NAME` varchar(255) NOT NULL,
+  `SPL_ALIAS` varchar(255) NOT NULL,
+  `SPL_DISPLAY` tinyint(1) NOT NULL,
+  `SPL_SORT` smallint(6) NOT NULL,
+  PRIMARY KEY (`SPL_ID`) USING BTREE,
+  UNIQUE KEY `SPL_ALIAS_2` (`SPL_ALIAS`) USING BTREE,
+  KEY `SPL_SORT` (`SPL_SORT`) USING BTREE,
+  KEY `SPL_ID` (`SPL_ID`) USING BTREE,
+  KEY `SPL_ALIAS` (`SPL_ALIAS`) USING BTREE
+) ENGINE=InnoDB AUTO_INCREMENT=72 DEFAULT CHARSET=utf8 ROW_FORMAT=DYNAMIC;
+/*!40101 SET character_set_client = @saved_cs_client */;
+
+--
+-- Dumping data for table `___XTR_SUPPLIER`
+--
+
+LOCK TABLES `___XTR_SUPPLIER` WRITE;
+/*!40000 ALTER TABLE `___XTR_SUPPLIER` DISABLE KEYS */;
+INSERT INTO `___XTR_SUPPLIER` VALUES (1,'A9','a9',1,1),(2,'AAD','aad',1,2),(3,'ACR','acr',1,3),(4,'AFP','afp',1,4),(5,'AK','ak',1,5),(6,'ALANKO','alanko',1,6),(7,'ALLMAKES','allmakes',1,7),(8,'AMC','amc',1,8),(9,'AMG','amg',1,9),(10,'APARA','apara',1,10),(11,'AUTO SYSTEM','auto-system',1,11),(12,'AUTOMEGA','automega',1,12),(13,'AUTORESERVE','autoreserve',1,13),(14,'AVA COOLING','ava-cooling',1,14),(15,'BG','bg',1,15),(16,'BM CATALYSTS','bm-catalysts',1,16),(17,'BOSAL','bosal',1,17),(18,'BRESCH','bresch',1,18),(19,'CAL','cal',1,19),(20,'CEVAM','cevam',1,20),(21,'CS','cs',1,21),(22,'DA SILVA','da-silva',1,22),(23,'DCS','dcs',1,23),(24,'DELPHI PONTOISE','delphi-pontoise',1,24),(25,'DIEDERICHS','diederichs',1,25),(26,'DISTRICASH (DCA)','districash-dca',1,26),(27,'DOYEN','doyen',1,27),(28,'EAI','eai',1,28),(29,'FEBI','febi',1,29),(30,'FRAP','frap',1,30),(31,'FULMEN','fulmen',1,31),(32,'HELLA','hella',1,32),(33,'HERTH+BUSS','herth-buss',1,33),(34,'HUTCHINSON','hutchinson',1,34),(35,'JACKOPARTS','jackoparts',1,35),(36,'JAKOPARTS','jakoparts',1,36),(37,'JCD','jcd',1,37),(38,'LIZARTE','lizarte',1,38),(39,'LUMLUX','lumlux',1,39),(40,'M11','m11',1,40),(41,'MAHLE','mahle',1,41),(42,'MALCO','malco',1,42),(43,'MANN-FILTER','mann-filter',1,43),(44,'MAPCO','mapco',1,44),(45,'MEAT & DORIA','meat-doria',1,45),(46,'MGA','mga',1,46),(47,'MOLCO','molco',1,47),(48,'MORADIA','moradia',1,48),(49,'NED','ned',1,49),(50,'NPS','nps',1,50),(51,'OPTIMAL','optimal',1,51),(52,'OTTOGO','ottogo',1,52),(53,'PAP','pap',1,53),(54,'PROCODIS','procodis',1,54),(55,'PRODIS','prodis',1,55),(56,'RCA','rca',1,56),(57,'RECORD','record',1,57),(58,'SAMI','sami',1,58),(59,'SASIC','sasic',1,59),(60,'SBS','sbs',1,60),(61,'SED (ROADHOUSE)','sed-roadhouse',1,61),(62,'SMD','smd',1,62),(63,'SOREA','sorea',1,63),(64,'THULE','thule',1,64),(65,'TOPRAN','topran',1,65),(66,'TURBO','turbo',1,66),(67,'TYC','tyc',1,67),(68,'VANHECK','vanheck',1,68),(69,'VIEROL','vierol',1,69),(71,'DCA','dca',1,99);
+/*!40000 ALTER TABLE `___XTR_SUPPLIER` ENABLE KEYS */;
+UNLOCK TABLES;
+
+--
+-- Table structure for table `___XTR_SUPPLIER_LINK_PM`
+--
+
+DROP TABLE IF EXISTS `___XTR_SUPPLIER_LINK_PM`;
+/*!40101 SET @saved_cs_client     = @@character_set_client */;
+/*!40101 SET character_set_client = utf8 */;
+CREATE TABLE `___XTR_SUPPLIER_LINK_PM` (
+  `SLPM_ID` int(10) unsigned NOT NULL AUTO_INCREMENT,
+  `SLPM_PM_ID` smallint(5) unsigned NOT NULL,
+  `SLPM_SPL_ID` smallint(5) unsigned NOT NULL,
+  `SLPM_DISPLAY` tinyint(1) NOT NULL DEFAULT '0',
+  PRIMARY KEY (`SLPM_ID`) USING BTREE,
+  KEY `SLPM_PM_ID` (`SLPM_PM_ID`) USING BTREE,
+  KEY `SLPM_SPL_ID` (`SLPM_SPL_ID`) USING BTREE,
+  KEY `SLPM_DISPLAY` (`SLPM_DISPLAY`) USING BTREE
+) ENGINE=InnoDB AUTO_INCREMENT=109 DEFAULT CHARSET=utf8 ROW_FORMAT=DYNAMIC;
+/*!40101 SET character_set_client = @saved_cs_client */;
+
+--
+-- Dumping data for table `___XTR_SUPPLIER_LINK_PM`
+--
+
+LOCK TABLES `___XTR_SUPPLIER_LINK_PM` WRITE;
+/*!40000 ALTER TABLE `___XTR_SUPPLIER_LINK_PM` DISABLE KEYS */;
+INSERT INTO `___XTR_SUPPLIER_LINK_PM` VALUES (1,150,3,1),(2,190,4,1),(3,360,16,1),(4,380,3,1),(5,380,49,1),(6,510,4,1),(7,510,48,1),(8,580,19,1),(9,580,13,1),(10,620,3,1),(11,620,4,1),(12,620,27,1),(13,640,53,1),(14,640,29,1),(15,670,53,1),(16,670,19,1),(17,670,49,1),(18,680,16,1),(19,700,52,1),(20,720,3,1),(21,720,21,1),(22,720,17,1),(23,730,53,1),(24,730,49,1),(25,730,68,1),(26,730,19,1),(27,730,3,1),(28,760,13,1),(29,760,19,1),(30,760,53,1),(31,810,3,1),(32,810,68,1),(33,890,3,1),(34,900,4,1),(35,920,19,1),(36,950,19,1),(37,950,68,1),(38,950,4,1),(39,1080,4,1),(40,1080,20,1),(41,1080,19,1),(42,1090,19,1),(43,1090,4,1),(44,1090,49,1),(45,1090,53,1),(46,1090,23,1),(47,1120,55,1),(48,1170,49,1),(49,1170,53,1),(50,1170,19,1),(51,1170,4,1),(52,1180,19,1),(53,1190,19,1),(54,1190,53,1),(55,1190,49,1),(56,1190,71,1),(57,1230,13,1),(58,1230,22,1),(59,1230,23,1),(60,1240,53,1),(61,1240,71,1),(62,1260,3,1),(63,1270,4,1),(64,1270,49,1),(65,1270,53,1),(66,1270,68,1),(67,1270,13,1),(68,1290,49,1),(69,1290,53,1),(70,1290,50,1),(71,1380,13,1),(72,1380,23,1),(73,4120,71,1),(74,4120,15,1),(75,4120,59,1),(76,2340,21,1),(77,3220,3,1),(78,2590,19,1),(79,3910,52,1),(80,1780,53,1),(81,4540,19,1),(82,3130,46,1),(83,3430,19,1),(84,4820,19,1),(85,380,53,1),(86,4440,3,1),(87,4290,3,1),(88,3080,71,1),(89,2630,71,1),(90,3610,3,1),(91,3040,71,1),(92,2950,19,1),(93,3410,71,1),(94,4380,53,1),(95,3820,19,1),(96,4300,53,1),(97,3030,45,1),(98,2040,3,1),(99,1180,3,1),(100,680,71,1),(101,1460,52,1),(102,3140,19,1),(103,3420,50,1),(104,2040,19,1),(105,3410,21,1),(106,2280,21,1),(107,4290,47,1),(108,2370,47,1);
+/*!40000 ALTER TABLE `___XTR_SUPPLIER_LINK_PM` ENABLE KEYS */;
+UNLOCK TABLES;
+/*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
+
+/*!40101 SET SQL_MODE=@OLD_SQL_MODE */;
+/*!40014 SET FOREIGN_KEY_CHECKS=@OLD_FOREIGN_KEY_CHECKS */;
+/*!40014 SET UNIQUE_CHECKS=@OLD_UNIQUE_CHECKS */;
+/*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
+/*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
+/*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
+/*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
+
+-- Dump completed on 2025-12-18 15:23:18

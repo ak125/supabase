@@ -1,0 +1,110 @@
+<h2>articles récents</h2>
+<h2>articles les plus lus</h2>
+<h1><?php echo $pageh1; ?></h1>
+<h2>Composition</h2>
+<h2>Ref. OEM</h2>
+<h2>Ref. Equipementiers</h2>
+<h2>Peut être montée sur</h2>
+<h5 class="modal-title" id="pieceTechnicalModalLabel">&nbsp;</h5>
+<h1><?php echo $pageh1; ?></h1>
+<h2><?php echo $result_bloc_listing['PIECE_FIL_NAME']." ".$result_bloc_listing['PSF_SIDE']; ?></h2>
+<h2>informations sur les <?php echo $pg_name_site; ?> de la <?php echo $marque_name_site; ?> <?php echo $modele_name_site; ?> <?php echo $type_name_site; ?></h2>
+<h2>Pièces à contrôler lors du remplacement des <?php echo $pg_name_site; ?></h2>
+<h2><?php echo $this_ba_h1; ?></h2>
+<h1><?php  echo $pageh1; ?></h1>
+<h2>Critères techniques</h2>
+<h2>Composition</h2>
+<h2>References OEM</h2>
+<h2>References Equipementiers</h2>
+<h2>Peut être montée sur</h2>
+<h1><?php echo $pageh1; ?></h1>
+<h2><?php echo $result_h2['BA2_H2']; ?></h2>
+<h3 class="blog" id="<?php echo $this_ba3_marker; ?>"><?php echo $result_h3['BA3_H3']; ?></h3>
+<h2>on vous propose</h2>
+<h2>Les <?php echo $pg_name_site; ?> des véhicules les plus vendus</h2>
+<h1>ACHAT DE PIÈCES DE VOITURE EN LIGNE</h1>
+<h2>Pièces detachées automobiles</h2>
+<h2>Le marché de la pièce automobile</h2>
+<h2>Les pièces détachées automobiles, pièces de rechange, pièces origine, après-vente autant d'appellationsles pièces autos d'origine OEM</h2>
+<h2>Les pièces détachées automobiles OES</h2>
+<h2>Les pièces détachées automobiles du marché de l'après-vente</h2>
+<h2>GAMME D'ÉCHANGE STANDARD</h2>
+<h2>Comment bien choisir les pièces auto ?</h2>
+<h2>Tableau</h2>
+<h1><?php echo $pageh1; ?></h1>
+<h2><?php echo $filter_pg_name; ?></h2>
+<h1><?php echo $pageh1; ?></h1>
+<h2><?php echo $result_bloc_listing['PG_NAME']; ?></h2>
+<h1><?php echo $pageh1; ?></h1>
+<h2><?php echo $result_h2['BG2_H2']; ?></h2>
+<h3 class="blog" id="<?php echo $this_bg3_marker; ?>"><?php echo $result_h3['BG3_H3']; ?></h3>
+<h2>on vous propose</h2>
+<h1><?php echo $pageh1; ?></h1>
+<h2>articles récents</h2>
+<h3><?php echo $this_bg_h1; ?></h3>
+<h3><?php echo $this_ba_h1; ?></h3>
+<h2>catégories</h2>
+<h2>articles les plus lus</h2>
+<h1><?php echo $pageH1; ?></h1>
+<h2><?php echo $pageH2; ?></h2>
+<h1><?php echo $pageH1; ?></h1>
+<h2><?php echo $pageH2; ?></h2>
+<h5 class="modal-title" id="itemUpdateModalLabel">&nbsp;</h5>
+<h2>Marques des constructeurs automobile</h2>
+<h2>LES PIÈCES AUTOS D'ORIGINE OEM</h2>
+<h2>LES MODELES LES PLUS CONSULTÉES</h2>
+<h1><?php echo $pageh1; ?></h1>
+<h2>LES MODELES LES PLUS CONSULTÉES <?php echo $marque_name_site; ?></h2>
+<h1><?php echo $pageh1; ?></h1>
+<h1><?php echo $pageh1; ?></h1>
+<h1><?php echo $pageh1; ?></h1>
+<h1><?php echo $pageh1; ?></h1>
+<h2>Catalogue <?php echo $pageh1; ?></h2>
+<h2>CATALOGUE PIÈCES AUTO <?php echo $marque_name_site; ?> LES PLUS vendus</h2>
+<h1><?php echo $pageh1; ?></h1>
+<h2 class="TXT">Données de connexion</h2>
+<h2 class="TXT">Données personnelles</h2>
+<h1><?php echo $pageh1; ?></h1>
+<h2>informations sur les <?php echo $pg_name_site; ?> de la <?php echo $marque_name_site; ?> <?php echo $modele_name_site; ?> <?php echo $type_name_site; ?></h2>
+<h2>Pièces à contrôler lors du remplacement des <?php echo $pg_name_site; ?></h2>
+<h2><?php echo $this_ba_h1; ?></h2>
+<h1><?php echo $pageh1; ?></h1>
+<h2>Les voitures les plus consultées de la marque <?php echo $marque_name_site; ?></h2>
+<h2>CATALOGUE PIÈCES AUTO <?php echo $marque_name_site; ?> LES PLUS VENDUS</h2>
+<h2><?php echo $this_bsm_h1; ?></h2>
+<h1><?php echo $pageh1; ?></h1>
+<h1><?php echo $pageh1; ?></h1>
+<h1><?php echo $pageh1; ?></h1>
+<h2>Marques automobile</h2>
+<h2>Catalogue <?php echo $pageh1; ?></h2>
+<h2>Les pièces les plus vendues</h2>
+<h2>Automecanik, votre magasin en ligne des pièces détachées</h2>
+<h2>Marque d'équipementiers d'origine et première monte des contructeurs automobiles</h2>
+<h1><?php echo $pageh1; ?></h1>
+<h1><?php echo $pageh1; ?></h1>
+<h1><?php echo $pageh1; ?></h1>
+<h2 class="TXTRED">Pour un traitement rapide et la vérification de la compatibilité des pièces avec votre véhicule, veuillez remplir les champs suivants :</h2>
+<h1><?php echo $pageh1; ?></h1>
+<h2><?php echo $result_bloc_listing['PIECE_FIL_NAME']." ".$result_bloc_listing['PSF_SIDE']; ?></h2>
+<h2>informations sur les <?php echo $pg_name_site; ?> de la <?php echo $marque_name_site; ?> <?php echo $modele_name_site; ?> <?php echo $type_name_site; ?></h2>
+<h2>Pièces à contrôler lors du remplacement des <?php echo $pg_name_site; ?></h2>
+<h2><?php echo $this_ba_h1; ?></h2>
+<h1><?php echo $pageh1; ?></h1>
+<h1><?php echo $pageh1; ?></h1>
+<h1><?php echo $pageh1; ?></h1>
+<h2><?php echo $this_ba_h1; ?></h2>
+<h2>Conseils sur les <?php echo $pg_name_site; ?></h2>
+<h2>Catalogue <?php echo $mf_name_site; ?></h2>
+<h2>Les motorisations les plus consultées</h2>
+<h2>&Eacute;quipementiers  <?php echo $pg_name_site; ?></h2>
+<h2>Informations sur les <?php echo $pg_name_site; ?></h2>
+<h1><?php echo $pageH1; ?></h1>
+<h2><?php echo $pageH2; ?></h2>
+<h1><?php echo $pageh1; ?></h1>
+<h2><?php echo $this_mf_name; ?></h2>
+<h3><?php echo $this_ba_h1; ?></h3>
+<h1><?php echo $pageh1; ?></h1>
+<h2>articles récents</h2>
+<h3><?php echo $this_bg_h1; ?></h3>
+<h2>articles les plus lus</h2>
+<h2><?php echo $this_mf_name; ?></h2>

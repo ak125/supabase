@@ -1,0 +1,1632 @@
+{
+  "summary": {
+    "total_files": 41,
+    "files_with_seo": 33
+  },
+  "page_types": {
+    "blog": [
+      "blog.index.php",
+      "blog.advice.gamme.php",
+      "blog.word.php",
+      "blog.guide.item.php",
+      "v7.blog.index.php",
+      "blog.guide.php",
+      "blog.constructeurs.php",
+      "blog.constructeurs.marque.php",
+      "v7.blog.advice.php",
+      "blog.advice.gamme.item.php",
+      "v7.blog.guide.php",
+      "blog.advice.php"
+    ],
+    "unknown": [
+      "v7.blog.header.section.php",
+      "config_ariane.conf.php",
+      "v7.blog.side.section.php",
+      "seo_sitemap.index.php",
+      "seo_z.index.php",
+      "seo_sitemap.constructeurs.php",
+      "extract_seo_via_php.php",
+      "seo__menu.section.php",
+      "config_analytics.track.php",
+      "config_sql.conf.php",
+      "seo_index.php",
+      "config_meta.conf.php"
+    ],
+    "standard": [
+      "support.contact.php",
+      "v7.support.gcrg.php",
+      "v7.support.contact.php",
+      "myspace.subscribe.php",
+      "v7.support.avis.php",
+      "support.faq.php",
+      "homepage_index.php",
+      "v7.support.faq.php",
+      "v7.support.cgv.php",
+      "mycart.show.php",
+      "v7.support.mine.php",
+      "v7.support.ps.php"
+    ],
+    "level2": [
+      "v7.constructeurs.type.php"
+    ],
+    "composit": [
+      "products.car.gamme.php",
+      "v7.products.car.gamme19-10-2021.php"
+    ],
+    "level1": [
+      "v7.constructeurs.marque24102021.php",
+      "v7.products.gamme.php"
+    ]
+  },
+  "seo_patterns": {
+    "title": [
+      "Mon Compte",
+      "domaincorename",
+      "pagetitle"
+    ],
+    "description": [
+      "Mon Compte",
+      "pagedescription"
+    ],
+    "keywords": [
+      "pagekeywords",
+      "Mon Compte"
+    ],
+    "robots": [
+      "index, follow",
+      "noindex, nofollow",
+      "pageRobots"
+    ],
+    "canonical": [
+      "<?php echo $canonicalLink; ?>",
+      "<?php echo $domain; ?>/<?php echo $blog; ?>/",
+      "<?php echo $domain; ?>/<?php echo $blog; ?>/<?php echo $guide; ?>",
+      "<?php echo $domain; ?>/<?php echo $blog; ?>/<?php echo $entretien; ?>",
+      "<?php echo $domain; ?>"
+    ],
+    "dns_prefetch": [
+      "https://ajax.googleapis.com",
+      "https://cdnjs.cloudflare.com",
+      "https://www.googletagmanager.com",
+      "https://www.google-analytics.com"
+    ],
+    "preload": [
+      "('font', '/assets/fonts/oswald-v35-latin-300.woff2')",
+      "('font', '/assets/fonts/oswald-v35-latin-regular.woff2')",
+      "('font', '/assets/fonts-2/rubik-v14-latin-regular.woff2')",
+      "('font', '/assets/fonts-2/rubik-v14-latin-700.woff2')",
+      "('font', '/assets/fonts-2/rubik-v14-latin-300.woff2')",
+      "('font', '/assets/fonts-2/rubik-v14-latin-500.woff2')",
+      "('font', '/assets/fonts/oswald-v35-latin-700.woff2')",
+      "('font', '/assets/fonts-2/rubik-v14-latin-600.woff2')",
+      "('font', '/assets/fonts/Pe-icon-7-stroke.woff?d7yf1v')"
+    ],
+    "h1": [
+      "pageh1",
+      "ACHAT DE PIÈCES DE VOITURE EN LIGNE",
+      "mes commandes",
+      "changer mon mot de passe",
+      "adresse de facturation",
+      "pageH1",
+      "mes messages",
+      "adresses de livraison",
+      "Bienvenue "
+    ],
+    "open_graph.og:title": [
+      "['<?php  echo $pageh1; ?>']"
+    ],
+    "open_graph.og:image": [
+      "['<?php echo $bg_wall_link_social; ?>']",
+      "['<?php echo $ba_wall_link_social; ?>']"
+    ]
+  },
+  "files": {
+    "blog.index.php": {
+      "filename": "blog.index.php",
+      "seo_elements": {
+        "title": [
+          "pagetitle"
+        ],
+        "description": [
+          "pagedescription"
+        ],
+        "keywords": [
+          "pagekeywords"
+        ],
+        "robots": [
+          "pageRobots"
+        ],
+        "canonical": "<?php echo $domain; ?>/<?php echo $blog; ?>/",
+        "dns_prefetch": [
+          "https://www.google-analytics.com",
+          "https://www.googletagmanager.com"
+        ],
+        "preload": [
+          [
+            "font",
+            "/assets/fonts/oswald-v35-latin-700.woff2"
+          ],
+          [
+            "font",
+            "/assets/fonts/oswald-v35-latin-300.woff2"
+          ],
+          [
+            "font",
+            "/assets/fonts/oswald-v35-latin-regular.woff2"
+          ]
+        ]
+      },
+      "page_type": "blog",
+      "ariane_file": "home",
+      "seo_variables_used": [
+        "Robots",
+        "description",
+        "title",
+        "keywords"
+      ]
+    },
+    "blog.advice.gamme.php": {
+      "filename": "blog.advice.gamme.php",
+      "seo_elements": {
+        "title": [
+          "pagetitle"
+        ],
+        "description": [
+          "pagedescription"
+        ],
+        "keywords": [
+          "pagekeywords"
+        ],
+        "robots": [
+          "pageRobots"
+        ],
+        "canonical": "<?php echo $canonicalLink; ?>",
+        "h1": [
+          "pageh1"
+        ],
+        "open_graph": {
+          "og:title": [
+            "<?php  echo $pageh1; ?>"
+          ],
+          "og:image": [
+            "<?php echo $ba_wall_link_social; ?>"
+          ]
+        },
+        "dns_prefetch": [
+          "https://www.google-analytics.com",
+          "https://www.googletagmanager.com"
+        ],
+        "preload": [
+          [
+            "font",
+            "/assets/fonts/oswald-v35-latin-700.woff2"
+          ],
+          [
+            "font",
+            "/assets/fonts/oswald-v35-latin-300.woff2"
+          ],
+          [
+            "font",
+            "/assets/fonts/oswald-v35-latin-regular.woff2"
+          ]
+        ]
+      },
+      "page_type": "blog",
+      "ariane_file": "gamme",
+      "seo_sql_queries": [
+        [
+          "SGCS_ID   \n\t\t\t\t\t",
+          "__SEO_GAMME_CAR_SWITCH"
+        ],
+        [
+          "SIS_ID   \n\t\t\t\t\t",
+          "__SEO_ITEM_SWITCH"
+        ],
+        [
+          "SGCS_ID   \n\t\t\t\t\t",
+          "__SEO_GAMME_CAR_SWITCH"
+        ],
+        [
+          "SGCS_ID   \n\t\t\t\t\t",
+          "__SEO_GAMME_CAR_SWITCH"
+        ]
+      ],
+      "seo_variables_used": [
+        "description",
+        "keywords",
+        "h1",
+        "title",
+        "Robots",
+        "content"
+      ]
+    },
+    "v7.blog.header.section.php": {
+      "filename": "v7.blog.header.section.php",
+      "seo_elements": {}
+    },
+    "blog.word.php": {
+      "filename": "blog.word.php",
+      "seo_elements": {
+        "title": [
+          "pagetitle"
+        ],
+        "description": [
+          "pagedescription"
+        ],
+        "keywords": [
+          "pagekeywords"
+        ],
+        "robots": [
+          "pageRobots"
+        ],
+        "canonical": "<?php echo $domain; ?>/<?php echo $blog; ?>/<?php echo $entretien; ?>",
+        "h1": [
+          "ACHAT DE PIÈCES DE VOITURE EN LIGNE"
+        ],
+        "dns_prefetch": [
+          "https://www.google-analytics.com",
+          "https://www.googletagmanager.com"
+        ],
+        "preload": [
+          [
+            "font",
+            "/assets/fonts/oswald-v35-latin-700.woff2"
+          ],
+          [
+            "font",
+            "/assets/fonts/oswald-v35-latin-300.woff2"
+          ],
+          [
+            "font",
+            "/assets/fonts/oswald-v35-latin-regular.woff2"
+          ]
+        ]
+      },
+      "page_type": "blog",
+      "ariane_file": "article",
+      "seo_variables_used": [
+        "Robots",
+        "description",
+        "title",
+        "keywords"
+      ]
+    },
+    "config_ariane.conf.php": {
+      "filename": "config_ariane.conf.php",
+      "seo_elements": {}
+    },
+    "blog.guide.item.php": {
+      "filename": "blog.guide.item.php",
+      "seo_elements": {
+        "title": [
+          "pagetitle"
+        ],
+        "description": [
+          "pagedescription"
+        ],
+        "keywords": [
+          "pagekeywords"
+        ],
+        "robots": [
+          "pageRobots"
+        ],
+        "canonical": "<?php echo $canonicalLink; ?>",
+        "h1": [
+          "pageh1"
+        ],
+        "open_graph": {
+          "og:title": [
+            "<?php  echo $pageh1; ?>"
+          ],
+          "og:image": [
+            "<?php echo $bg_wall_link_social; ?>"
+          ]
+        },
+        "dns_prefetch": [
+          "https://www.google-analytics.com",
+          "https://www.googletagmanager.com"
+        ],
+        "preload": [
+          [
+            "font",
+            "/assets/fonts/oswald-v35-latin-700.woff2"
+          ],
+          [
+            "font",
+            "/assets/fonts/oswald-v35-latin-300.woff2"
+          ],
+          [
+            "font",
+            "/assets/fonts/oswald-v35-latin-regular.woff2"
+          ]
+        ]
+      },
+      "page_type": "blog",
+      "ariane_file": "guide.item",
+      "seo_variables_used": [
+        "description",
+        "keywords",
+        "h1",
+        "title",
+        "Robots",
+        "content"
+      ]
+    },
+    "v7.blog.index.php": {
+      "filename": "v7.blog.index.php",
+      "seo_elements": {
+        "title": [
+          "pagetitle"
+        ],
+        "description": [
+          "pagedescription"
+        ],
+        "keywords": [
+          "pagekeywords"
+        ],
+        "robots": [
+          "pageRobots"
+        ],
+        "canonical": "<?php echo $canonicalLink; ?>",
+        "h1": [
+          "pageh1"
+        ]
+      },
+      "page_type": "blog",
+      "ariane_file": "home",
+      "seo_variables_used": [
+        "keywords",
+        "h1",
+        "title",
+        "Robots",
+        "description"
+      ]
+    },
+    "v7.blog.side.section.php": {
+      "filename": "v7.blog.side.section.php",
+      "seo_elements": {}
+    },
+    "seo_sitemap.index.php": {
+      "filename": "seo_sitemap.index.php",
+      "seo_elements": {
+        "title": [
+          "domaincorename"
+        ],
+        "h1": [
+          "pageH1"
+        ]
+      }
+    },
+    "seo_z.index.php": {
+      "filename": "seo_z.index.php",
+      "seo_elements": {
+        "title": [
+          "domaincorename"
+        ],
+        "h1": [
+          "pageH1"
+        ]
+      }
+    },
+    "blog.guide.php": {
+      "filename": "blog.guide.php",
+      "seo_elements": {
+        "title": [
+          "pagetitle"
+        ],
+        "description": [
+          "pagedescription"
+        ],
+        "keywords": [
+          "pagekeywords"
+        ],
+        "robots": [
+          "pageRobots"
+        ],
+        "canonical": "<?php echo $domain; ?>/<?php echo $blog; ?>/<?php echo $guide; ?>",
+        "dns_prefetch": [
+          "https://www.google-analytics.com",
+          "https://www.googletagmanager.com"
+        ],
+        "preload": [
+          [
+            "font",
+            "/assets/fonts/oswald-v35-latin-700.woff2"
+          ],
+          [
+            "font",
+            "/assets/fonts/oswald-v35-latin-300.woff2"
+          ],
+          [
+            "font",
+            "/assets/fonts/oswald-v35-latin-regular.woff2"
+          ]
+        ]
+      },
+      "page_type": "blog",
+      "ariane_file": "guide",
+      "seo_variables_used": [
+        "Robots",
+        "description",
+        "title",
+        "keywords"
+      ]
+    },
+    "seo_sitemap.constructeurs.php": {
+      "filename": "seo_sitemap.constructeurs.php",
+      "seo_elements": {
+        "title": [
+          "domaincorename"
+        ]
+      }
+    },
+    "blog.constructeurs.php": {
+      "filename": "blog.constructeurs.php",
+      "seo_elements": {
+        "title": [
+          "pagetitle"
+        ],
+        "description": [
+          "pagedescription"
+        ],
+        "keywords": [
+          "pagekeywords"
+        ],
+        "robots": [
+          "pageRobots"
+        ],
+        "canonical": "<?php echo $domain; ?>/<?php echo $blog; ?>/<?php echo $entretien; ?>",
+        "dns_prefetch": [
+          "https://www.google-analytics.com",
+          "https://www.googletagmanager.com"
+        ],
+        "preload": [
+          [
+            "font",
+            "/assets/fonts/oswald-v35-latin-700.woff2"
+          ],
+          [
+            "font",
+            "/assets/fonts/oswald-v35-latin-300.woff2"
+          ],
+          [
+            "font",
+            "/assets/fonts/oswald-v35-latin-regular.woff2"
+          ]
+        ]
+      },
+      "page_type": "blog",
+      "ariane_file": "constructeurs",
+      "seo_sql_queries": [
+        [
+          "STS_ID   \n\t\t\t\t\t",
+          "__SEO_TYPE_SWITCH"
+        ],
+        [
+          "STS_ID   \n\t\t\t\t\t",
+          "__SEO_TYPE_SWITCH"
+        ]
+      ],
+      "seo_variables_used": [
+        "Robots",
+        "description",
+        "title",
+        "keywords"
+      ]
+    },
+    "extract_seo_via_php.php": {
+      "filename": "extract_seo_via_php.php",
+      "seo_elements": {},
+      "seo_sql_queries": [
+        [
+          "*",
+          "___META_TAGS_ARIANE"
+        ],
+        [
+          "*",
+          "__BLOG_META_TAGS_ARIANE"
+        ],
+        [
+          "*",
+          "__SEO_GAMME"
+        ],
+        [
+          "*",
+          "__SEO_TYPE"
+        ]
+      ]
+    },
+    "blog.constructeurs.marque.php": {
+      "filename": "blog.constructeurs.marque.php",
+      "seo_elements": {
+        "title": [
+          "pagetitle"
+        ],
+        "description": [
+          "pagedescription"
+        ],
+        "keywords": [
+          "pagekeywords"
+        ],
+        "robots": [
+          "pageRobots"
+        ],
+        "canonical": "<?php echo $canonicalLink; ?>",
+        "h1": [
+          "pageh1"
+        ],
+        "dns_prefetch": [
+          "https://www.google-analytics.com",
+          "https://www.googletagmanager.com"
+        ],
+        "preload": [
+          [
+            "font",
+            "/assets/fonts/oswald-v35-latin-700.woff2"
+          ],
+          [
+            "font",
+            "/assets/fonts/oswald-v35-latin-300.woff2"
+          ],
+          [
+            "font",
+            "/assets/fonts/oswald-v35-latin-regular.woff2"
+          ]
+        ]
+      },
+      "page_type": "blog",
+      "ariane_file": "marque",
+      "seo_sql_queries": [
+        [
+          "STS_ID   \n\t\t\t\t\t",
+          "__SEO_TYPE_SWITCH"
+        ],
+        [
+          "STS_ID   \n\t\t\t\t\t",
+          "__SEO_TYPE_SWITCH"
+        ]
+      ],
+      "seo_variables_used": [
+        "description",
+        "keywords",
+        "h1",
+        "title",
+        "Robots",
+        "content"
+      ]
+    },
+    "seo__menu.section.php": {
+      "filename": "seo__menu.section.php",
+      "seo_elements": {}
+    },
+    "config_analytics.track.php": {
+      "filename": "config_analytics.track.php",
+      "seo_elements": {}
+    },
+    "config_sql.conf.php": {
+      "filename": "config_sql.conf.php",
+      "seo_elements": {}
+    },
+    "seo_index.php": {
+      "filename": "seo_index.php",
+      "seo_elements": {
+        "title": [
+          "domaincorename"
+        ],
+        "h1": [
+          "pageH1"
+        ]
+      }
+    },
+    "config_meta.conf.php": {
+      "filename": "config_meta.conf.php",
+      "seo_elements": {
+        "title": [
+          "Mon Compte"
+        ],
+        "description": [
+          "Mon Compte"
+        ],
+        "keywords": [
+          "Mon Compte"
+        ],
+        "robots": [
+          "index, follow",
+          "noindex, nofollow",
+          "index, follow",
+          "noindex, nofollow",
+          "index, follow",
+          "noindex, nofollow"
+        ],
+        "h1": [
+          "Bienvenue ",
+          "mes messages",
+          "mes commandes",
+          "changer mon mot de passe",
+          "adresse de facturation",
+          "adresses de livraison"
+        ]
+      },
+      "seo_variables_used": [
+        "keywords",
+        "h1",
+        "title",
+        "content",
+        "Robots",
+        "description"
+      ]
+    },
+    "v7.blog.advice.php": {
+      "filename": "v7.blog.advice.php",
+      "seo_elements": {
+        "title": [
+          "pagetitle"
+        ],
+        "description": [
+          "pagedescription"
+        ],
+        "keywords": [
+          "pagekeywords"
+        ],
+        "robots": [
+          "pageRobots"
+        ],
+        "canonical": "<?php echo $canonicalLink; ?>",
+        "h1": [
+          "pageh1"
+        ]
+      },
+      "page_type": "blog",
+      "ariane_file": "advice",
+      "seo_variables_used": [
+        "keywords",
+        "h1",
+        "title",
+        "Robots",
+        "description"
+      ]
+    },
+    "blog.advice.gamme.item.php": {
+      "filename": "blog.advice.gamme.item.php",
+      "seo_elements": {},
+      "page_type": "blog"
+    },
+    "v7.blog.guide.php": {
+      "filename": "v7.blog.guide.php",
+      "seo_elements": {
+        "title": [
+          "pagetitle"
+        ],
+        "description": [
+          "pagedescription"
+        ],
+        "keywords": [
+          "pagekeywords"
+        ],
+        "robots": [
+          "pageRobots"
+        ],
+        "canonical": "<?php echo $canonicalLink; ?>",
+        "h1": [
+          "pageh1"
+        ]
+      },
+      "page_type": "blog",
+      "ariane_file": "guide",
+      "seo_variables_used": [
+        "keywords",
+        "h1",
+        "title",
+        "Robots",
+        "description"
+      ]
+    },
+    "blog.advice.php": {
+      "filename": "blog.advice.php",
+      "seo_elements": {
+        "title": [
+          "pagetitle"
+        ],
+        "description": [
+          "pagedescription"
+        ],
+        "keywords": [
+          "pagekeywords"
+        ],
+        "robots": [
+          "pageRobots"
+        ],
+        "canonical": "<?php echo $domain; ?>/<?php echo $blog; ?>/<?php echo $entretien; ?>",
+        "dns_prefetch": [
+          "https://www.google-analytics.com",
+          "https://www.googletagmanager.com"
+        ],
+        "preload": [
+          [
+            "font",
+            "/assets/fonts/oswald-v35-latin-700.woff2"
+          ],
+          [
+            "font",
+            "/assets/fonts/oswald-v35-latin-300.woff2"
+          ],
+          [
+            "font",
+            "/assets/fonts/oswald-v35-latin-regular.woff2"
+          ]
+        ]
+      },
+      "page_type": "blog",
+      "ariane_file": "advice",
+      "seo_variables_used": [
+        "Robots",
+        "description",
+        "title",
+        "keywords"
+      ]
+    },
+    "support.contact.php": {
+      "filename": "support.contact.php",
+      "seo_elements": {
+        "title": [
+          "pagetitle"
+        ],
+        "description": [
+          "pagedescription"
+        ],
+        "keywords": [
+          "pagekeywords"
+        ],
+        "robots": [
+          "pageRobots"
+        ],
+        "h1": [
+          "pageh1"
+        ]
+      },
+      "page_type": "standard",
+      "ariane_file": "contact",
+      "seo_variables_used": [
+        "keywords",
+        "h1",
+        "title",
+        "content",
+        "Robots",
+        "description"
+      ]
+    },
+    "v7.support.gcrg.php": {
+      "filename": "v7.support.gcrg.php",
+      "seo_elements": {
+        "title": [
+          "pagetitle"
+        ],
+        "description": [
+          "pagedescription"
+        ],
+        "keywords": [
+          "pagekeywords"
+        ],
+        "robots": [
+          "pageRobots"
+        ],
+        "canonical": "<?php echo $domain; ?>",
+        "h1": [
+          "pageh1"
+        ]
+      },
+      "page_type": "standard",
+      "ariane_file": "gcrg",
+      "seo_variables_used": [
+        "keywords",
+        "h1",
+        "title",
+        "content",
+        "Robots",
+        "description"
+      ]
+    },
+    "v7.support.contact.php": {
+      "filename": "v7.support.contact.php",
+      "seo_elements": {
+        "title": [
+          "pagetitle"
+        ],
+        "description": [
+          "pagedescription"
+        ],
+        "keywords": [
+          "pagekeywords"
+        ],
+        "robots": [
+          "pageRobots"
+        ],
+        "canonical": "<?php echo $domain; ?>",
+        "h1": [
+          "pageh1"
+        ]
+      },
+      "page_type": "standard",
+      "ariane_file": "contact",
+      "seo_variables_used": [
+        "keywords",
+        "h1",
+        "title",
+        "content",
+        "Robots",
+        "description"
+      ]
+    },
+    "v7.constructeurs.type.php": {
+      "filename": "v7.constructeurs.type.php",
+      "seo_elements": {
+        "title": [
+          "pagetitle"
+        ],
+        "description": [
+          "pagedescription"
+        ],
+        "keywords": [
+          "pagekeywords"
+        ],
+        "robots": [
+          "pageRobots"
+        ],
+        "canonical": "<?php echo $canonicalLink; ?>",
+        "h1": [
+          "pageh1"
+        ],
+        "dns_prefetch": [
+          "https://www.google-analytics.com",
+          "https://www.googletagmanager.com",
+          "https://ajax.googleapis.com",
+          "https://cdnjs.cloudflare.com"
+        ],
+        "preload": [
+          [
+            "font",
+            "/assets/fonts/Pe-icon-7-stroke.woff?d7yf1v"
+          ],
+          [
+            "font",
+            "/assets/fonts-2/rubik-v14-latin-300.woff2"
+          ],
+          [
+            "font",
+            "/assets/fonts-2/rubik-v14-latin-regular.woff2"
+          ],
+          [
+            "font",
+            "/assets/fonts-2/rubik-v14-latin-600.woff2"
+          ],
+          [
+            "font",
+            "/assets/fonts-2/rubik-v14-latin-500.woff2"
+          ],
+          [
+            "font",
+            "/assets/fonts-2/rubik-v14-latin-700.woff2"
+          ]
+        ]
+      },
+      "page_type": "level2",
+      "ariane_file": "constructeurs.type",
+      "seo_sql_queries": [
+        [
+          "STS_ID   \n\t\t\t\t\t",
+          "__SEO_TYPE_SWITCH"
+        ],
+        [
+          "STS_ID   \n\t\t\t\t\t",
+          "__SEO_TYPE_SWITCH"
+        ],
+        [
+          "STS_ID   \n\t\t\t\t\t",
+          "__SEO_TYPE_SWITCH"
+        ],
+        [
+          "STS_ID   \n\t\t\t\t\t",
+          "__SEO_TYPE_SWITCH"
+        ],
+        [
+          "STS_ID   \n\t\t\t\t\t",
+          "__SEO_TYPE_SWITCH"
+        ],
+        [
+          "SGCS_ID   \n\t\t\t\t\t\t\t\t",
+          "__SEO_GAMME_CAR_SWITCH"
+        ],
+        [
+          "SIS_ID   \n\t\t\t\t\t\t\t\t",
+          "__SEO_ITEM_SWITCH"
+        ],
+        [
+          "SGCS_ID   \n\t\t\t\t\t\t\t\t",
+          "__SEO_GAMME_CAR_SWITCH"
+        ],
+        [
+          "SGCS_ID   \n\t\t\t\t\t\t\t\t",
+          "__SEO_GAMME_CAR_SWITCH"
+        ]
+      ],
+      "seo_variables_used": [
+        "description",
+        "keywords",
+        "h1",
+        "title",
+        "Robots",
+        "content"
+      ]
+    },
+    "myspace.subscribe.php": {
+      "filename": "myspace.subscribe.php",
+      "seo_elements": {
+        "title": [
+          "pagetitle"
+        ],
+        "description": [
+          "pagedescription"
+        ],
+        "keywords": [
+          "pagekeywords"
+        ],
+        "robots": [
+          "pageRobots"
+        ],
+        "h1": [
+          "pageh1"
+        ]
+      },
+      "page_type": "standard",
+      "ariane_file": "newmember",
+      "seo_variables_used": [
+        "keywords",
+        "h1",
+        "title",
+        "content",
+        "Robots",
+        "description"
+      ]
+    },
+    "products.car.gamme.php": {
+      "filename": "products.car.gamme.php",
+      "seo_elements": {
+        "title": [
+          "pagetitle"
+        ],
+        "description": [
+          "pagedescription"
+        ],
+        "keywords": [
+          "pagekeywords"
+        ],
+        "robots": [
+          "pageRobots"
+        ],
+        "canonical": "<?php echo $canonicalLink; ?>",
+        "h1": [
+          "pageh1"
+        ],
+        "dns_prefetch": [
+          "https://www.google-analytics.com",
+          "https://www.googletagmanager.com",
+          "https://ajax.googleapis.com",
+          "https://cdnjs.cloudflare.com"
+        ],
+        "preload": [
+          [
+            "font",
+            "/assets/fonts/oswald-v35-latin-700.woff2"
+          ],
+          [
+            "font",
+            "/assets/fonts/oswald-v35-latin-300.woff2"
+          ],
+          [
+            "font",
+            "/assets/fonts/oswald-v35-latin-regular.woff2"
+          ]
+        ]
+      },
+      "page_type": "composit",
+      "ariane_file": "p",
+      "seo_sql_queries": [
+        [
+          "SIS_ID   \n\t\t\t\t\t",
+          "__SEO_ITEM_SWITCH"
+        ],
+        [
+          "SIS_ID   \n\t\t\t\t\t",
+          "__SEO_ITEM_SWITCH"
+        ],
+        [
+          "SGCS_ID   \n\t\t\t\t\t",
+          "__SEO_GAMME_CAR_SWITCH"
+        ],
+        [
+          "SGCS_ID   \n\t\t\t\t\t",
+          "__SEO_GAMME_CAR_SWITCH"
+        ],
+        [
+          "SGCS_ID   \n\t\t\t\t\t",
+          "__SEO_GAMME_CAR_SWITCH"
+        ],
+        [
+          "SIS_ID   \n\t\t\t\t\t",
+          "__SEO_ITEM_SWITCH"
+        ],
+        [
+          "SGCS_ID   \n\t\t\t\t\t\t",
+          "__SEO_GAMME_CAR_SWITCH"
+        ],
+        [
+          "SGCS_ID   \n\t\t\t\t\t\t",
+          "__SEO_GAMME_CAR_SWITCH"
+        ],
+        [
+          "SGCS_ID   \n\t\t\t\t\t\t",
+          "__SEO_GAMME_CAR_SWITCH"
+        ],
+        [
+          "SGCS_ID   \n\t\t\t\t\t\t",
+          "__SEO_GAMME_CAR_SWITCH"
+        ],
+        [
+          "SGCS_ID   \n\t\t\t\t\t\t",
+          "__SEO_GAMME_CAR_SWITCH"
+        ],
+        [
+          "SGCS_ID   \n\t\t\t\t\t\t",
+          "__SEO_GAMME_CAR_SWITCH"
+        ],
+        [
+          "SGCS_ID   \n\t\t\t\t\t\t",
+          "__SEO_GAMME_CAR_SWITCH"
+        ],
+        [
+          "SIS_ID   \n\t\t\t\t\t\t",
+          "__SEO_ITEM_SWITCH"
+        ],
+        [
+          "SGCS_ID   \n\t\t\t\t\t\t",
+          "__SEO_GAMME_CAR_SWITCH"
+        ],
+        [
+          "SGCS_ID   \n\t\t\t\t\t\t",
+          "__SEO_GAMME_CAR_SWITCH"
+        ]
+      ],
+      "seo_variables_used": [
+        "description",
+        "keywords",
+        "h1",
+        "title",
+        "Robots",
+        "content"
+      ]
+    },
+    "v7.constructeurs.marque24102021.php": {
+      "filename": "v7.constructeurs.marque24102021.php",
+      "seo_elements": {
+        "title": [
+          "pagetitle"
+        ],
+        "description": [
+          "pagedescription"
+        ],
+        "keywords": [
+          "pagekeywords"
+        ],
+        "robots": [
+          "pageRobots"
+        ],
+        "canonical": "<?php echo $canonicalLink; ?>",
+        "h1": [
+          "pageh1"
+        ]
+      },
+      "page_type": "level1",
+      "ariane_file": "constructeurs.marque",
+      "seo_sql_queries": [
+        [
+          "STS_ID   \n\t\t\t\t\t\t\t\t",
+          "__SEO_TYPE_SWITCH"
+        ],
+        [
+          "STS_ID   \n\t\t\t\t\t\t\t\t",
+          "__SEO_TYPE_SWITCH"
+        ],
+        [
+          "SGCS_ID   \n\t\t\t\t\t\t\t\t",
+          "__SEO_GAMME_CAR_SWITCH"
+        ],
+        [
+          "SIS_ID   \n\t\t\t\t\t\t\t\t",
+          "__SEO_ITEM_SWITCH"
+        ],
+        [
+          "SGCS_ID   \n\t\t\t\t\t\t\t\t",
+          "__SEO_GAMME_CAR_SWITCH"
+        ],
+        [
+          "SGCS_ID   \n\t\t\t\t\t\t\t\t",
+          "__SEO_GAMME_CAR_SWITCH"
+        ]
+      ],
+      "seo_variables_used": [
+        "description",
+        "keywords",
+        "h1",
+        "title",
+        "Robots",
+        "content"
+      ]
+    },
+    "v7.support.avis.php": {
+      "filename": "v7.support.avis.php",
+      "seo_elements": {
+        "title": [
+          "pagetitle"
+        ],
+        "description": [
+          "pagedescription"
+        ],
+        "keywords": [
+          "pagekeywords"
+        ],
+        "robots": [
+          "pageRobots"
+        ],
+        "canonical": "<?php echo $domain; ?>",
+        "h1": [
+          "pageh1"
+        ]
+      },
+      "page_type": "standard",
+      "ariane_file": "avis",
+      "seo_variables_used": [
+        "keywords",
+        "h1",
+        "title",
+        "content",
+        "Robots",
+        "description"
+      ]
+    },
+    "support.faq.php": {
+      "filename": "support.faq.php",
+      "seo_elements": {
+        "title": [
+          "pagetitle"
+        ],
+        "description": [
+          "pagedescription"
+        ],
+        "keywords": [
+          "pagekeywords"
+        ],
+        "robots": [
+          "pageRobots"
+        ],
+        "h1": [
+          "pageh1"
+        ]
+      },
+      "page_type": "standard",
+      "ariane_file": "faq",
+      "seo_variables_used": [
+        "keywords",
+        "h1",
+        "title",
+        "content",
+        "Robots",
+        "description"
+      ]
+    },
+    "homepage_index.php": {
+      "filename": "homepage_index.php",
+      "seo_elements": {
+        "title": [
+          "pagetitle"
+        ],
+        "description": [
+          "pagedescription"
+        ],
+        "keywords": [
+          "pagekeywords"
+        ],
+        "robots": [
+          "pageRobots"
+        ],
+        "canonical": "<?php echo $domain; ?>",
+        "h1": [
+          "pageh1"
+        ],
+        "dns_prefetch": [
+          "https://www.google-analytics.com",
+          "https://www.googletagmanager.com",
+          "https://ajax.googleapis.com",
+          "https://cdnjs.cloudflare.com"
+        ],
+        "preload": [
+          [
+            "font",
+            "/assets/fonts/Pe-icon-7-stroke.woff?d7yf1v"
+          ],
+          [
+            "font",
+            "/assets/fonts-2/rubik-v14-latin-300.woff2"
+          ],
+          [
+            "font",
+            "/assets/fonts-2/rubik-v14-latin-regular.woff2"
+          ],
+          [
+            "font",
+            "/assets/fonts-2/rubik-v14-latin-600.woff2"
+          ],
+          [
+            "font",
+            "/assets/fonts-2/rubik-v14-latin-500.woff2"
+          ],
+          [
+            "font",
+            "/assets/fonts-2/rubik-v14-latin-700.woff2"
+          ]
+        ]
+      },
+      "page_type": "standard",
+      "ariane_file": "home",
+      "seo_variables_used": [
+        "keywords",
+        "h1",
+        "title",
+        "Robots",
+        "description"
+      ]
+    },
+    "v7.support.faq.php": {
+      "filename": "v7.support.faq.php",
+      "seo_elements": {
+        "title": [
+          "pagetitle"
+        ],
+        "description": [
+          "pagedescription"
+        ],
+        "keywords": [
+          "pagekeywords"
+        ],
+        "robots": [
+          "pageRobots"
+        ],
+        "canonical": "<?php echo $domain; ?>",
+        "h1": [
+          "pageh1"
+        ]
+      },
+      "page_type": "standard",
+      "ariane_file": "faq",
+      "seo_variables_used": [
+        "keywords",
+        "h1",
+        "title",
+        "content",
+        "Robots",
+        "description"
+      ]
+    },
+    "v7.support.cgv.php": {
+      "filename": "v7.support.cgv.php",
+      "seo_elements": {
+        "title": [
+          "pagetitle"
+        ],
+        "description": [
+          "pagedescription"
+        ],
+        "keywords": [
+          "pagekeywords"
+        ],
+        "robots": [
+          "pageRobots"
+        ],
+        "canonical": "<?php echo $domain; ?>",
+        "h1": [
+          "pageh1"
+        ]
+      },
+      "page_type": "standard",
+      "ariane_file": "cgv",
+      "seo_variables_used": [
+        "keywords",
+        "h1",
+        "title",
+        "content",
+        "Robots",
+        "description"
+      ]
+    },
+    "mycart.show.php": {
+      "filename": "mycart.show.php",
+      "seo_elements": {
+        "title": [
+          "pagetitle"
+        ],
+        "description": [
+          "pagedescription"
+        ],
+        "keywords": [
+          "pagekeywords"
+        ],
+        "robots": [
+          "pageRobots"
+        ],
+        "h1": [
+          "pageh1"
+        ]
+      },
+      "page_type": "standard",
+      "ariane_file": "mycart",
+      "seo_variables_used": [
+        "keywords",
+        "h1",
+        "title",
+        "Robots",
+        "description"
+      ]
+    },
+    "v7.products.car.gamme19-10-2021.php": {
+      "filename": "v7.products.car.gamme19-10-2021.php",
+      "seo_elements": {
+        "title": [
+          "pagetitle"
+        ],
+        "description": [
+          "pagedescription"
+        ],
+        "keywords": [
+          "pagekeywords"
+        ],
+        "robots": [
+          "pageRobots"
+        ],
+        "canonical": "<?php echo $canonicalLink; ?>",
+        "h1": [
+          "pageh1"
+        ],
+        "dns_prefetch": [
+          "https://www.google-analytics.com",
+          "https://www.googletagmanager.com",
+          "https://ajax.googleapis.com",
+          "https://cdnjs.cloudflare.com"
+        ],
+        "preload": [
+          [
+            "font",
+            "/assets/fonts/Pe-icon-7-stroke.woff?d7yf1v"
+          ]
+        ]
+      },
+      "page_type": "composit",
+      "ariane_file": "p",
+      "seo_sql_queries": [
+        [
+          "SIS_ID   \n\t\t\t\t\t",
+          "__SEO_ITEM_SWITCH"
+        ],
+        [
+          "SIS_ID   \n\t\t\t\t\t",
+          "__SEO_ITEM_SWITCH"
+        ],
+        [
+          "SGCS_ID   \n\t\t\t\t\t",
+          "__SEO_GAMME_CAR_SWITCH"
+        ],
+        [
+          "SGCS_ID   \n\t\t\t\t\t",
+          "__SEO_GAMME_CAR_SWITCH"
+        ],
+        [
+          "SGCS_ID   \n\t\t\t\t\t",
+          "__SEO_GAMME_CAR_SWITCH"
+        ],
+        [
+          "SIS_ID   \n\t\t\t\t\t",
+          "__SEO_ITEM_SWITCH"
+        ],
+        [
+          "SGCS_ID   \n\t\t\t\t\t\t",
+          "__SEO_GAMME_CAR_SWITCH"
+        ],
+        [
+          "SGCS_ID   \n\t\t\t\t\t\t",
+          "__SEO_GAMME_CAR_SWITCH"
+        ],
+        [
+          "SGCS_ID   \n\t\t\t\t\t\t",
+          "__SEO_GAMME_CAR_SWITCH"
+        ],
+        [
+          "SGCS_ID   \n\t\t\t\t\t\t",
+          "__SEO_GAMME_CAR_SWITCH"
+        ],
+        [
+          "SGCS_ID   \n\t\t\t\t\t\t",
+          "__SEO_GAMME_CAR_SWITCH"
+        ],
+        [
+          "SGCS_ID   \n\t\t\t\t\t\t",
+          "__SEO_GAMME_CAR_SWITCH"
+        ],
+        [
+          "SGCS_ID   \n\t\t\t\t\t\t\t\t",
+          "__SEO_GAMME_CAR_SWITCH"
+        ],
+        [
+          "SIS_ID   \n\t\t\t\t\t\t\t\t",
+          "__SEO_ITEM_SWITCH"
+        ],
+        [
+          "SGCS_ID   \n\t\t\t\t\t\t\t\t",
+          "__SEO_GAMME_CAR_SWITCH"
+        ],
+        [
+          "SGCS_ID   \n\t\t\t\t\t\t\t\t",
+          "__SEO_GAMME_CAR_SWITCH"
+        ]
+      ],
+      "seo_variables_used": [
+        "description",
+        "keywords",
+        "h1",
+        "title",
+        "Robots",
+        "content"
+      ]
+    },
+    "v7.support.mine.php": {
+      "filename": "v7.support.mine.php",
+      "seo_elements": {
+        "title": [
+          "pagetitle"
+        ],
+        "description": [
+          "pagedescription"
+        ],
+        "keywords": [
+          "pagekeywords"
+        ],
+        "robots": [
+          "pageRobots"
+        ],
+        "canonical": "<?php echo $domain; ?>",
+        "h1": [
+          "pageh1"
+        ]
+      },
+      "page_type": "standard",
+      "ariane_file": "mine",
+      "seo_variables_used": [
+        "keywords",
+        "h1",
+        "title",
+        "content",
+        "Robots",
+        "description"
+      ]
+    },
+    "v7.support.ps.php": {
+      "filename": "v7.support.ps.php",
+      "seo_elements": {
+        "title": [
+          "pagetitle"
+        ],
+        "description": [
+          "pagedescription"
+        ],
+        "keywords": [
+          "pagekeywords"
+        ],
+        "robots": [
+          "pageRobots"
+        ],
+        "canonical": "<?php echo $domain; ?>",
+        "h1": [
+          "pageh1"
+        ]
+      },
+      "page_type": "standard",
+      "ariane_file": "ps",
+      "seo_variables_used": [
+        "keywords",
+        "h1",
+        "title",
+        "content",
+        "Robots",
+        "description"
+      ]
+    },
+    "v7.products.gamme.php": {
+      "filename": "v7.products.gamme.php",
+      "seo_elements": {
+        "title": [
+          "pagetitle"
+        ],
+        "description": [
+          "pagedescription"
+        ],
+        "keywords": [
+          "pagekeywords"
+        ],
+        "robots": [
+          "pageRobots"
+        ],
+        "canonical": "<?php echo $canonicalLink; ?>",
+        "h1": [
+          "pageh1"
+        ],
+        "dns_prefetch": [
+          "https://www.google-analytics.com",
+          "https://www.googletagmanager.com",
+          "https://ajax.googleapis.com",
+          "https://cdnjs.cloudflare.com"
+        ],
+        "preload": [
+          [
+            "font",
+            "/assets/fonts/Pe-icon-7-stroke.woff?d7yf1v"
+          ],
+          [
+            "font",
+            "/assets/fonts-2/rubik-v14-latin-300.woff2"
+          ],
+          [
+            "font",
+            "/assets/fonts-2/rubik-v14-latin-regular.woff2"
+          ],
+          [
+            "font",
+            "/assets/fonts-2/rubik-v14-latin-600.woff2"
+          ],
+          [
+            "font",
+            "/assets/fonts-2/rubik-v14-latin-500.woff2"
+          ],
+          [
+            "font",
+            "/assets/fonts-2/rubik-v14-latin-700.woff2"
+          ]
+        ]
+      },
+      "page_type": "level1",
+      "ariane_file": "products.gamme",
+      "seo_sql_queries": [
+        [
+          "SGCS_ID   \n\t\t\t\t\t\t\t\t",
+          "__SEO_GAMME_CAR_SWITCH"
+        ],
+        [
+          "SIS_ID   \n\t\t\t\t\t\t\t\t",
+          "__SEO_ITEM_SWITCH"
+        ],
+        [
+          "SGCS_ID   \n\t\t\t\t\t\t\t\t",
+          "__SEO_GAMME_CAR_SWITCH"
+        ],
+        [
+          "SGCS_ID   \n\t\t\t\t\t\t\t\t",
+          "__SEO_GAMME_CAR_SWITCH"
+        ]
+      ],
+      "seo_variables_used": [
+        "description",
+        "keywords",
+        "h1",
+        "title",
+        "Robots",
+        "content"
+      ]
+    }
+  }
+}
